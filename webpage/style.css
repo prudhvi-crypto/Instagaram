@@ -1,0 +1,114 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+}
+
+.container {
+    display: flex;
+}
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    border-right: 1px solid #ddd;
+    padding: 30px 20px;
+    position: fixed;
+}
+
+.sidebar h2 {
+    font-family: cursive;
+    margin-bottom: 40px;
+}
+
+.sidebar p {
+    padding: 15px 5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.sidebar p:hover {
+    background: #eee;
+    border-radius: 8px;
+}
+
+main {
+    width: 500px;
+    margin: 30px auto;
+}
+
+.stories {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+}
+
+.stories div {
+    text-align: center;
+}
+
+.stories img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid #e1306c;
+}
+
+.stories p {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.post {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.post h3 {
+    padding: 15px;
+}
+
+.post-img {
+    width: 100%;
+    display: block;
+}
+
+.actions {
+    padding: 10px;
+}
+
+.actions button {
+    border: none;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.post p {
+    padding: 5px 10px;
+}
+
+.likes {
+    font-weight: bold;
+}
+
+@media(max-width: 600px) {
+    .sidebar {
+        display: none;
+    }
+
+    main {
+        width: 100%;
+        margin: 10px auto;
+    }
+}
